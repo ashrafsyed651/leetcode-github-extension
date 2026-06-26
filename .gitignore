@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Mac
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+
+# Chrome Extension Specific
+*.crx
+*.zip
